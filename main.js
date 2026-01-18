@@ -1,4 +1,3 @@
-// main.js - FINAL VERSION with Button Switching, Sorting, and A-G Filter
 
 const statusBox = document.getElementById("status-message");
 const scheduleContainer = document.getElementById("schedule-container");
